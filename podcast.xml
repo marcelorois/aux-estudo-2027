@@ -475,5 +475,38 @@
 <itunes:duration>652</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
+<item>
+<title>Redação, tese ao vivo: muitos temas, muitas teses</title>
+<description>Redação, tese ao vivo: muitos temas, muitas teses</description>
+<itunes:episode>13</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/13-redacao-temas-teses.mp3?v=57ce5de2c9" length="4785214" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-13-redacao-temas-teses.mp3-57ce5de2c9</guid>
+<pubDate>Thu, 26 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:duration>598</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Redação, raio-x: repertório além dos livros da lista</title>
+<description>Redação, raio-x: repertório além dos livros da lista</description>
+<itunes:episode>14</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/14-redacao-repertorio-alem.mp3?v=663c9a7836" length="5111427" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-14-redacao-repertorio-alem.mp3-663c9a7836</guid>
+<pubDate>Thu, 26 Nov 2026 21:00:00 GMT</pubDate>
+<itunes:duration>638</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Mapa de conexões: as nove obras em pares e trios</title>
+<description>Mapa de conexões: as nove obras em pares e trios</description>
+<itunes:episode>15</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/15-literatura-recap.mp3?v=8884662699" length="5794364" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-15-literatura-recap.mp3-8884662699</guid>
+<pubDate>Thu, 26 Nov 2026 22:00:00 GMT</pubDate>
+<itunes:duration>724</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 </channel>
 </rss>
