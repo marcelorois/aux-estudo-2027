@@ -531,14 +531,91 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>El Niño e La Niña: o oceano que muda a chuva do Brasil</title>
-<description>El Niño e La Niña: o oceano que muda a chuva do Brasil</description>
+<title>Episódio de Prévia 1: El Niño e La Niña, o oceano que muda a chuva do Brasil</title>
+<description>Episódio de Prévia 1: El Niño e La Niña, o oceano que muda a chuva do Brasil</description>
 <itunes:episode>18</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
-<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/18-el-nino-la-nina.mp3?v=934d23f1e5" length="3117699" type="audio/mpeg"/>
-<guid isPermaLink="false">fuv27-18-el-nino-la-nina.mp3-934d23f1e5</guid>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/18-el-nino-la-nina.mp3?v=abcbecfbc7" length="3117723" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-18-el-nino-la-nina.mp3-abcbecfbc7</guid>
 <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
 <itunes:duration>389</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episódio de Prévia 2: Amazônia, desmatamento e quem decide sobre a floresta</title>
+<description>Episódio de Prévia 2: Amazônia, desmatamento e quem decide sobre a floresta</description>
+<itunes:episode>19</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/19-previa-amazonia.mp3?v=1613ecdb3d" length="2966617" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-19-previa-amazonia.mp3-1613ecdb3d</guid>
+<pubDate>Fri, 27 Nov 2026 02:00:00 GMT</pubDate>
+<itunes:duration>370</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episódio de Prévia 3: Minerais críticos e a nova geopolítica da energia</title>
+<description>Episódio de Prévia 3: Minerais críticos e a nova geopolítica da energia</description>
+<itunes:episode>20</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/20-previa-minerais.mp3?v=813caf559c" length="3132118" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-20-previa-minerais.mp3-813caf559c</guid>
+<pubDate>Fri, 27 Nov 2026 03:00:00 GMT</pubDate>
+<itunes:duration>391</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episódio de Prévia 4: Migrações e fronteiras na América Latina</title>
+<description>Episódio de Prévia 4: Migrações e fronteiras na América Latina</description>
+<itunes:episode>21</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/21-previa-migracoes.mp3?v=7e9bf61a1e" length="3065486" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-21-previa-migracoes.mp3-7e9bf61a1e</guid>
+<pubDate>Fri, 27 Nov 2026 04:00:00 GMT</pubDate>
+<itunes:duration>383</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episódio de Prévia 5: Imperialismo e Apartheid, de Berlim a Soweto</title>
+<description>Episódio de Prévia 5: Imperialismo e Apartheid, de Berlim a Soweto</description>
+<itunes:episode>22</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/22-previa-apartheid.mp3?v=189cf8f7ef" length="3077775" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-22-previa-apartheid.mp3-189cf8f7ef</guid>
+<pubDate>Fri, 27 Nov 2026 05:00:00 GMT</pubDate>
+<itunes:duration>384</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episódio de Prévia 6: De 1776 a 1948, os direitos e quem ficou de fora</title>
+<description>Episódio de Prévia 6: De 1776 a 1948, os direitos e quem ficou de fora</description>
+<itunes:episode>23</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/23-previa-direitos.mp3?v=4a0e3e3468" length="3183571" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-23-previa-direitos.mp3-4a0e3e3468</guid>
+<pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
+<itunes:duration>397</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episódio de Prévia 7: Da crise de 1929 aos totalitarismos</title>
+<description>Episódio de Prévia 7: Da crise de 1929 aos totalitarismos</description>
+<itunes:episode>24</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/24-previa-totalitarismos.mp3?v=b7c5e56019" length="3213318" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-24-previa-totalitarismos.mp3-b7c5e56019</guid>
+<pubDate>Fri, 27 Nov 2026 07:00:00 GMT</pubDate>
+<itunes:duration>401</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Episódio de Prévia 8: Era Vargas, populismo e trabalhismo</title>
+<description>Episódio de Prévia 8: Era Vargas, populismo e trabalhismo</description>
+<itunes:episode>25</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/25-previa-vargas.mp3?v=6c97fa2090" length="3339462" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-25-previa-vargas.mp3-6c97fa2090</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
+<itunes:duration>417</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
