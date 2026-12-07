@@ -508,5 +508,38 @@
 <itunes:duration>724</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
+<item>
+<title>Véspera de Geografia: seis questões em quinze minutos</title>
+<description>Véspera de Geografia: seis questões em quinze minutos</description>
+<itunes:episode>16</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/16-revisao-geografia.mp3?v=cce4f6b908" length="6784514" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-16-revisao-geografia.mp3-cce4f6b908</guid>
+<pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+<itunes:duration>848</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Revisão de História: as seis questões de amanhã</title>
+<description>Revisão de História: as seis questões de amanhã</description>
+<itunes:episode>17</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/17-revisao-historia.mp3?v=d9b90e9b43" length="6897406" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-17-revisao-historia.mp3-d9b90e9b43</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+<itunes:duration>862</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>El Niño e La Niña: o oceano que muda a chuva do Brasil</title>
+<description>El Niño e La Niña: o oceano que muda a chuva do Brasil</description>
+<itunes:episode>18</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://marcelorois.github.io/aux-estudo-2027/episodios/18-el-nino-la-nina.mp3?v=934d23f1e5" length="3117699" type="audio/mpeg"/>
+<guid isPermaLink="false">fuv27-18-el-nino-la-nina.mp3-934d23f1e5</guid>
+<pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
+<itunes:duration>389</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 </channel>
 </rss>
